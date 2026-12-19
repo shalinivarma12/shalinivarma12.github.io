@@ -1,0 +1,717 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Shalini Medishetty portfolio</title>
+<meta name="claude:search" content="Personal website of a senior content and brand specialist from Hyderabad with 4.8 years in brand strategy, creative writing, founder ghostwriting, social media handling and video scripts. Visitors read about her, browse services, a results scorecard, founder-led social media work with post analytics, carousels, SEO case studies, LinkedIn articles, freelance brands and her work history, then get in touch. White editorial design with cyan (#27D5EC) as the secondary colour with large serif headlines, blue-tinted portraits, thin rules, clean white sections, a two-row scrolling banner of brands she has worked with, case studies with reels, salon dashboards and an expo video, a note on organising badminton club events, a spinning circular badge, scrolling tickers and gentle scroll animations. Also called a social media manager website or personal brand site.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;500;600;700&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400&display=swap" rel="stylesheet">
+<style>
+/* White editorial: serif headlines, grotesk text, thin rules, deep teal ink, cyan #27D5EC as the secondary colour */
+:root{color-scheme:light dark;
+  --bg:light-dark(#ffffff,#061a1f);--ink:light-dark(#0a2c35,#e8fbfe);--soft:light-dark(#4b6870,#9cc1c8);--line:light-dark(#d6eef2,#1a3a41);--alt:light-dark(#f3fdfe,#0b252b);
+  --sky:#27d5ec;--sky2:#c9f4fa;--deep:#052a33;--k:#27d5ec;--w:#ffffff;--serif:Newsreader,Georgia,"Times New Roman",serif;--sans:"Hanken Grotesk","Helvetica Neue",Arial,sans-serif}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.65 var(--sans);overflow-x:clip}
+h1,h2,h3,p,ul,figure{margin:0}
+h1,h2{font-family:var(--serif);font-weight:400;line-height:1.04;letter-spacing:-.015em;text-wrap:balance}
+h2{font-size:clamp(36px,5vw,60px)}
+h2 em,h1 em{font-style:italic}
+h3{font-weight:600;line-height:1.25}
+a{color:inherit;text-underline-offset:3px}
+img{max-width:100%;display:block}
+:focus-visible{outline:2px solid currentColor;outline-offset:3px}
+.wrap{max-width:1240px;margin:0 auto;padding-left:max(5vw,16px);padding-right:max(5vw,16px)}
+.sec{padding-block:clamp(64px,9vw,128px)}
+.dark{border-top:1px solid var(--line)}
+.kick{display:flex;align-items:center;gap:14px;font-size:14px;font-weight:600;margin-bottom:22px}
+.kick::before{content:"";width:36px;height:3px;background:var(--sky)}
+.lede{font-size:clamp(17px,1.5vw,19px);max-width:36em;margin-top:20px;color:var(--soft)}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:0 24px;border:1px solid var(--sky);background:var(--sky);color:var(--deep);border-radius:999px;font:600 15px var(--sans);text-decoration:none;cursor:pointer;transition:background .2s,color .2s}
+.btn:hover{background:var(--deep);border-color:var(--deep);color:var(--w)}
+.btn.o{background:transparent;color:var(--ink);border-color:var(--ink)}
+.btn.o:hover{background:var(--ink);color:var(--bg)}
+.nb{display:flex;gap:8px}
+.nb button{min-width:46px;min-height:46px;border-radius:50%;border:1px solid var(--line);background:transparent;color:var(--ink);font-size:17px;cursor:pointer}
+.nb button:hover{border-color:var(--ink)}
+.bw{filter:grayscale(1) sepia(.3) hue-rotate(145deg) saturate(2) brightness(1.05)}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+<style>
+/* Motion: hero entrance, spinning badge, scroll progress, view-driven reveals, hover inversions. All off under reduced motion. */
+.prog{position:fixed;top:0;left:0;right:0;height:4px;background:var(--sky);transform-origin:0 50%;transform:scaleX(0);z-index:40}
+@supports (animation-timeline:scroll()){.prog{animation:grow linear both;animation-timeline:scroll(root)}}
+@keyframes grow{to{transform:scaleX(1)}}
+header{transition:box-shadow .3s}
+header.sc{box-shadow:0 8px 24px rgba(5,42,51,.08)}
+.rise span{display:inline-block;animation:up .9s cubic-bezier(.2,.7,.1,1) both}
+.rise span:nth-child(2){animation-delay:.06s}.rise span:nth-child(3){animation-delay:.12s}.rise span:nth-child(4){animation-delay:.18s}.rise span:nth-child(5){animation-delay:.24s}.rise em span:nth-child(1){animation-delay:.32s}.rise em span:nth-child(2){animation-delay:.38s}.rise>span:last-child{animation-delay:.46s}
+@keyframes up{from{opacity:0;transform:translateY(.6em) rotate(2deg)}}
+.rise em{background:linear-gradient(var(--sky),var(--sky)) 0 92%/0 6px no-repeat;animation:line 1s .9s cubic-bezier(.6,0,.2,1) forwards}
+@keyframes line{to{background-size:100% 6px}}
+.hero .kick,.hero p,.hero .btns{animation:fade .9s .5s both}
+.hero .btns{animation-delay:.65s}
+@keyframes fade{from{opacity:0;transform:translateY(14px)}}
+.hero .ph img{animation:wipe 1.3s .15s cubic-bezier(.7,0,.2,1) both;transition:filter .6s}
+.hero .ph:hover img{filter:none}
+@keyframes wipe{from{clip-path:inset(100% 0 0 0)}to{clip-path:inset(0 0 0 0)}}
+.badge{position:absolute;z-index:2;left:-56px;top:28px;width:118px;height:118px;animation:spin 18s linear infinite}
+.badge text{fill:var(--deep);font:600 13.5px var(--sans);letter-spacing:.08em}
+.badge path[stroke]{animation:spin 18s linear infinite reverse;transform-origin:100px 100px}
+@keyframes spin{to{transform:rotate(360deg)}}
+@media(max-width:820px){.badge{left:auto;right:12px;top:12px;width:92px;height:92px}}
+.tick.rev div{animation-direction:reverse}
+.tick.rev{margin-top:0}
+.tick.rev span::after{color:var(--sky)}
+@supports (animation-timeline:view()){
+  .sec h2,.sec .lede,.kick{animation:fade linear both;animation-timeline:view();animation-range:entry 5% cover 28%}
+  .hero .kick{animation:fade .9s .5s both;animation-timeline:auto}
+  .svc article,.kc,.pc,.sh,.fr article,.row,.path div,.tiles div,.ins div,.vc,.pr,.arts li,.accts li{animation:lift linear both;animation-timeline:view();animation-range:entry 0% cover 22%}
+  .br .t b{transform-origin:0 50%;animation:bar linear both;animation-timeline:view();animation-range:entry 10% cover 35%}
+  .hero .ph img{animation:wipe 1.3s .15s cubic-bezier(.7,0,.2,1) both,drift linear both;animation-timeline:auto,scroll(root);animation-range:normal,0 900px}
+  .li figure img{animation:zoom linear both;animation-timeline:view()}
+}
+@keyframes lift{from{opacity:.15;transform:translateY(36px)}}
+@keyframes bar{from{transform:scaleX(.08)}}
+@keyframes drift{to{object-position:50% 40%}}
+@keyframes zoom{from{transform:scale(1.12)}to{transform:scale(1)}}
+.li figure{overflow:hidden}
+.svc article,.kc,.fr article{transition:background .35s,color .35s}
+.svc article:hover,.kc:hover,.fr article:hover{background:var(--alt);box-shadow:inset 0 4px 0 var(--sky)}
+.pc{transition:translate .35s,box-shadow .35s}
+.pc:hover{translate:0 -6px;box-shadow:0 18px 40px rgba(39,213,236,.3)}
+.pc img,.sh img,.cr img{transition:transform .6s cubic-bezier(.2,.7,.1,1)}
+.pc:hover img,.sh:hover img{transform:scale(1.04)}
+.cr img:hover{transform:scale(1.03)}
+.sh{overflow:hidden}.sh button{overflow:hidden}
+.btn{position:relative;overflow:hidden}
+.arts li,.accts li,.row{transition:padding .3s}
+.arts li:hover,.row:hover{padding-left:12px}
+.row:hover h3{font-style:italic}
+.phone{animation:float 6s ease-in-out infinite}
+@keyframes float{50%{transform:translateY(-12px)}}
+.cursor{position:fixed;left:0;top:0;width:12px;height:12px;border-radius:50%;background:#fff;mix-blend-mode:difference;pointer-events:none;z-index:60;transform:translate(-50%,-50%);transition:width .25s,height .25s;display:none}
+.cursor.big{width:54px;height:54px}
+@media (hover:hover) and (pointer:fine){.cursor{display:block}}
+@media (prefers-reduced-motion:reduce){.cursor{display:none}.rise em{background-size:100% 6px}}
+</style>
+</head>
+<body>
+
+<style>
+header{position:sticky;top:0;z-index:30;background:var(--bg);border-bottom:1px solid var(--line)}
+header .wrap{display:flex;align-items:center;gap:28px;min-height:66px}
+.logo{font:400 22px var(--serif);text-decoration:none;white-space:nowrap}
+.logo em{font-style:italic}
+header nav{display:flex;gap:2px 26px;overflow-x:auto;scrollbar-width:none;margin-left:auto}
+header nav a{flex:none;text-decoration:none;font-size:14.5px;color:var(--soft);padding:12px 0}
+header nav a:hover{color:var(--ink)}
+header .btn{min-height:40px;padding:0 18px;font-size:14px;flex:none}
+@media(max-width:900px){.logo,header .btn{display:none}header nav{margin-left:0}}
+</style>
+<div class="prog" aria-hidden="true"></div>
+<header><div class="wrap"><a class="logo" href="#top">Shalini <em>Medishetty</em></a>
+<nav aria-label="Sections"><a href="#about">About</a><a href="#services">Services</a><a href="#receipts">Results</a><a href="#work">Social</a><a href="#cases">Reels</a><a href="#seo">SEO</a><a href="#linkedin">LinkedIn</a><a href="#journey">Experience</a></nav>
+<a class="btn" href="#contact">Get in touch</a></div></header>
+
+<style>
+.hero .hw{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,.75fr);gap:clamp(28px,5vw,72px);align-items:end;padding-block:clamp(44px,7vw,96px) 0}
+.hero h1{font-size:clamp(46px,7.4vw,104px)}
+.hero p{font-size:clamp(17px,1.6vw,20px);max-width:31em;margin-top:28px;color:var(--soft)}
+.hero .btns{display:flex;gap:12px;flex-wrap:wrap;margin-top:34px}
+.hero figure{position:relative;align-self:stretch;min-height:440px}
+.hero figure img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 22%}
+.hero figcaption{position:absolute;left:0;bottom:0;background:var(--bg);padding:10px 16px 0 0;font-size:13.5px;color:var(--soft)}
+.facts{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));border-top:3px solid var(--sky);margin-top:clamp(40px,6vw,72px)}
+.facts div{padding:22px 18px 30px 0}
+.facts div+div{padding-left:22px;border-left:1px solid var(--line)}
+.facts b{display:block;font:400 clamp(38px,4.6vw,60px)/1 var(--serif)}
+.facts span{display:block;color:var(--soft);font-size:14.5px;margin-top:8px}
+@media(max-width:820px){.hero .hw{grid-template-columns:minmax(0,1fr)}.hero figure{min-height:400px;order:-1}.facts{grid-template-columns:repeat(2,minmax(0,1fr))}.facts div:nth-child(3){padding-left:0;border-left:0}.facts div:nth-child(n+3){border-top:1px solid var(--line)}}
+</style>
+<section class="hero" id="top"><div class="wrap hw">
+  <div>
+    <span class="kick">Senior Content &amp; Brand Specialist · 4.8 years · Hyderabad</span>
+    <h1 class="rise"><span>I</span> <span>write</span> <span>the</span> <span>posts</span> <span>people</span> <em><span>stop</span> <span>scrolling</span></em> <span>for.</span></h1>
+    <p>Hi, I'm Shalini. I build brands with words: brand strategy, creative writing, and ghostwriting for founders and CEOs. I handle LinkedIn, X and Instagram for founders and professionals, and write the scripts behind their short and long videos.</p>
+    <div class="btns"><a class="btn" href="#work">See the work</a><a class="btn o" href="#contact">Get in touch</a></div>
+  </div>
+  <figure class="ph"><svg class="badge" viewBox="0 0 200 200" aria-hidden="true"><defs><path id="cir" d="M100 100m-78 0a78 78 0 1 1 156 0a78 78 0 1 1-156 0"/></defs><circle cx="100" cy="100" r="99" fill="var(--sky)"/><text><textPath href="#cir">Senior Content &amp; Brand Specialist · Open to work · </textPath></text><path d="M100 70v60M70 100h60" stroke="var(--deep)" stroke-width="3"/></svg><img src="img/shalini.jpg" alt="Shalini Medishetty at the LinkedIn office" width="720" height="947"><figcaption>At the LinkedIn office</figcaption></figure>
+</div>
+<div class="wrap"><div class="facts">
+  <div><b>4.8</b><span>years in brand and content</span></div>
+  <div><b>Millions</b><span>of impressions at FinalLayer</span></div>
+  <div><b>15+</b><span>brands, founders and CEOs</span></div>
+  <div><b>6</b><span>platforms, from LinkedIn to YouTube scripts</span></div>
+</div>
+
+</div></section>
+
+<style>
+.tick{background:var(--sky);color:var(--deep);overflow:hidden;margin-top:clamp(32px,5vw,56px)}
+.tick div{display:flex;width:max-content;animation:run 44s linear infinite}
+.tick span{font:italic 400 clamp(22px,2.6vw,32px)/1 var(--serif);padding:20px 0;white-space:nowrap}
+.tick span::after{content:"/";font-style:normal;color:var(--w);margin:0 26px}
+@keyframes run{to{transform:translateX(-50%)}}
+</style>
+<style>
+.logos{padding:34px 0 30px;border-bottom:1px solid var(--line);overflow:hidden}
+.logos p{text-align:center;font-size:14px;font-weight:600;color:var(--soft);margin-bottom:20px}
+.lg{overflow:hidden;-webkit-mask-image:linear-gradient(90deg,transparent,#000 8%,#000 92%,transparent);mask-image:linear-gradient(90deg,transparent,#000 8%,#000 92%,transparent)}
+.lg+.lg{margin-top:14px}
+.lg div{display:flex;width:max-content;animation:run 60s linear infinite}
+.lg.r div{animation-direction:reverse;animation-duration:70s}
+.lg:hover div{animation-play-state:paused}
+.lg span{display:flex;align-items:center;gap:12px;height:84px;margin-right:16px;padding:0 24px;border:1px solid var(--line);border-radius:16px;background:#fff;white-space:nowrap;transition:border-color .3s,transform .3s}
+.lg span:hover{border-color:var(--sky);transform:translateY(-3px)}
+.lg img{height:48px;width:auto;max-width:220px;object-fit:contain;border-radius:6px}
+.lg b{font:500 26px/1 var(--serif);color:#0a2c35}
+.lg em{font:italic 400 17px var(--serif);color:#4b6870}
+@media (prefers-reduced-motion:reduce){.lg{-webkit-mask-image:none;mask-image:none}.lg div{width:auto;flex-wrap:wrap;justify-content:center;gap:12px 0;padding:0 16px}.lg .dup{display:none}}
+</style>
+<section class="logos" aria-label="Brands I have worked with">
+  <p>Brands I've written for and worked with</p>
+  <div class="lg"><div id="lg1"></div></div>
+  <div class="lg r"><div id="lg2"></div></div>
+</section>
+<div class="tick" aria-hidden="true"><div id="tk"></div></div>
+
+<style>
+#about .ab{display:grid;grid-template-columns:minmax(0,.85fr) minmax(0,1.15fr);gap:clamp(28px,6vw,96px)}
+#about h2{font-size:clamp(38px,5.4vw,68px)}
+#about .copy p{font-size:clamp(17px,1.55vw,19.5px);line-height:1.7}
+#about .copy p+p{margin-top:18px}
+#about .copy p:first-child::first-letter{font:400 4.4em/.8 var(--serif);float:left;margin:6px 10px 0 0}
+#about .sign{font:italic 400 26px var(--serif);margin-top:26px}
+@media(max-width:860px){#about .ab{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="sec" id="about"><div class="wrap ab">
+  <div><span class="kick">About</span><h2>Most of my job is <em>listening</em>. The rest is telling the story well.</h2></div>
+  <div class="copy">
+    <p>Almost five years ago I was writing poster copy for Facebook campaigns at Accenture. Since then I've written career content for LinkedIn through Cognizant, ghostwritten for founders and CEOs, scripted Reels and long-form videos, and shaped brand voices for companies from tax software to AI. Most of it for people far busier than me.</p>
+    <p>What I care about is simple: did anyone read it, and did they do something after? So I check. I sit with GA, Search Console and the native analytics on every platform, see what worked, and write the next one better. A good hook matters. So does posting on day 85 of 90.</p>
+    <p>Brand strategy is where I start. Before I write a single post I want to know who the brand is for, what it stands for and how it should sound. The writing gets easier, and better, after that.</p>
+    <p class="sign">Shalini</p>
+  </div>
+</div></section>
+
+<style>
+#services{background:var(--alt)}
+.svc{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));margin-top:48px;border-top:1px solid var(--ink)}
+.svc article{padding:28px 28px 34px 0;border-bottom:1px solid var(--line)}
+.svc article:not(:nth-child(3n+1)){padding-left:28px;border-left:1px solid var(--line)}
+.svc .num{font:italic 400 18px var(--serif);color:var(--soft)}
+.svc h3{font:400 28px/1.1 var(--serif);margin-top:14px}
+.svc p{font-size:15.5px;color:var(--soft);margin-top:10px}
+@media(max-width:900px){.svc{grid-template-columns:repeat(2,minmax(0,1fr))}.svc article,.svc article:not(:nth-child(3n+1)){padding:24px 20px 28px 0;border-left:0}.svc article:nth-child(2n){padding-left:20px;border-left:1px solid var(--line)}}
+@media(max-width:560px){.svc{grid-template-columns:minmax(0,1fr)}.svc article:nth-child(2n){padding-left:0;border-left:0}}
+</style>
+<section class="sec" id="services"><div class="wrap">
+  <span class="kick">Services</span>
+  <h2>What I do <em>best</em></h2>
+  <div class="svc">
+    <article><span class="num">one</span><h3>Brand strategy</h3><p>Positioning, voice and content pillars, worked out before the first post goes live, so everything sounds like the same brand.</p></article>
+    <article><span class="num">two</span><h3>Ghostwriting for founders and CEOs</h3><p>Posts that sound like you on a good day. For founders, CEOs and directors who know what they think but don't have time to write it down.</p></article>
+    <article><span class="num">three</span><h3>LinkedIn, X and Instagram handling</h3><p>The whole account for founders and professionals: calendar, posts, threads, carousels, replies in the comments and the report at the end of the month.</p></article>
+    <article><span class="num">four</span><h3>Video scripts, short and long</h3><p>Reels, Shorts and long-form scripts with a hook in the first few seconds and a reason to stay until the end.</p></article>
+    <article><span class="num">five</span><h3>Storytelling and creative writing</h3><p>Brand stories, campaign ideas, newsletters and case studies that people actually read to the last line.</p></article>
+    <article><span class="num">six</span><h3>SEO and website copy</h3><p>Homepages, landing pages and blogs written to rank on Google and show up in AI answers. Copy for 6 of 7 product websites at two companies.</p></article>
+  </div>
+</div></section>
+
+<style>
+.kg{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));margin-top:48px;border-top:1px solid var(--ink);border-left:1px solid var(--line)}
+.kc{padding:22px 20px 24px;border-right:1px solid var(--line);border-bottom:1px solid var(--line);display:flex;flex-direction:column}
+.kc .area{font-size:13.5px;font-weight:600;color:var(--soft)}
+.kc b{display:block;font:400 clamp(36px,3.4vw,48px)/1 var(--serif);margin-top:14px}
+.kc .what{font-size:14.5px;font-weight:600;margin-top:8px;line-height:1.4}
+.kc ul{padding-left:16px;margin-top:10px;font-size:13.5px;color:var(--soft);line-height:1.5}
+.kc li+li{margin-top:4px}
+.kc a{margin-top:auto;padding-top:14px;font-size:13.5px;font-weight:600;text-decoration:none}
+.kc a:hover{text-decoration:underline}
+.kc.inv{background:var(--sky);color:var(--deep)}.kc.inv .area,.kc.inv ul,.kc.inv a{color:var(--deep)}
+@media(max-width:1100px){.kg{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media(max-width:820px){.kg{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:480px){.kg{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="sec" id="receipts"><div class="wrap">
+  <span class="kick">Results</span>
+  <h2>The <em>receipts</em></h2>
+  <p class="lede">Ten things a content lead gets judged on, and what I've got to show for each. Every number links back to where it came from.</p>
+  <div class="kg">
+    <article class="kc inv"><span class="area">Reach</span><b>Millions</b><span class="what">of impressions across company, executive and client accounts</span><ul><li>1.17M+ from sixteen posts alone</li><li>414,823 on a single founder post</li></ul><a href="#posts">See the posts →</a></article>
+    <article class="kc"><span class="area">Audience growth</span><b>+155%</b><span class="what">rise in median impressions in 90 days</span><ul><li>One post hit 160k, 212x the median</li><li>Up to 15k new impressions an hour</li></ul><a href="#analytics">See the analytics →</a></article>
+    <article class="kc"><span class="area">Engagement</span><b>+25%</b><span class="what">time on page after a copy rewrite</span><ul><li>+20% session duration on EZ2290</li><li>Bounce rate down 12% and 8%</li></ul><a href="#seo">See the data →</a></article>
+    <article class="kc"><span class="area">Leads</span><b>3X</b><span class="what">more qualified leads through the ELEVATE AI funnel</span><ul><li>180+ qualified leads in 90 days from one blog</li></ul><a href="#elevate">See the system →</a></article>
+    <article class="kc"><span class="area">Conversions</span><b>+40%</b><span class="what">signup conversion rate from one case study</span><ul><li>22% conversion on product pages in tax season</li><li>+18% free trial conversions</li></ul><a href="#seo">See the projects →</a></article>
+    <article class="kc"><span class="area">Search</span><b>+170%</b><span class="what">organic traffic in 12 months</span><ul><li>65% of target keywords on page one</li><li>+110% traffic to 54 state pages</li></ul><a href="#seo">See the rankings →</a></article>
+    <article class="kc"><span class="area">Consistency</span><b>85 of 90</b><span class="what">days with a post, about 11 a week</span><ul><li>Longest gap between posts: 2 days</li></ul><a href="#analytics">See the rhythm →</a></article>
+    <article class="kc"><span class="area">Brand voice</span><b>5</b><span class="what">voices written in parallel without mixing them up</span><ul><li>15+ brands, founders and CEOs so far</li></ul><a href="#work">See the accounts →</a></article>
+    <article class="kc"><span class="area">AI in production</span><b>6</b><span class="what">platforms fed by a multi-agent content engine</span><ul><li>Six compliance checks before anything goes live</li></ul><a href="#elevate">See the workflow →</a></article>
+    <article class="kc"><span class="area">Partners and reporting</span><b>10</b><span class="what">influencers onboarded from one pitch template</span><ul><li>Monthly reports from GA, GSC and SEMrush</li></ul><a href="#feed">See the creative →</a></article>
+  </div>
+</div></section>
+
+<style>
+.wk{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(32px,6vw,96px);align-items:center;margin-top:48px}
+.phone{background:#052a33;border-radius:40px;padding:12px;border:1px solid #052a33;box-shadow:0 30px 60px rgba(39,213,236,.35);max-width:330px;width:100%;justify-self:center}
+.phone .scr{border-radius:30px;overflow:hidden;background:#000;color:#fff;padding:18px 10px 10px}
+.phone .top{display:flex;align-items:center;gap:12px;padding:0 6px}
+.phone .av{width:56px;height:56px;border-radius:50%;background:var(--sky);color:var(--deep);display:grid;place-items:center;font:500 20px var(--serif);flex:none}
+.phone .top b{display:block;font-size:15px}
+.phone .top small{display:block;font-size:12.5px;color:#9a9a96;line-height:1.35}
+.phone .grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:2px;margin-top:16px}
+.phone .grid img{aspect-ratio:4/5;object-fit:cover;width:100%}
+.wk .copy p{font-size:clamp(17px,1.5vw,19px);color:var(--soft)}
+.wk .copy p+p{margin-top:16px}
+.accts{list-style:none;padding:0;margin-top:30px;border-top:1px solid var(--ink)}
+.accts li{display:flex;justify-content:space-between;gap:6px 16px;flex-wrap:wrap;padding:13px 0;border-bottom:1px solid var(--line);align-items:baseline}
+.accts b{font-weight:600;font-size:15.5px;color:var(--ink)}
+.accts small{font-size:13.5px;color:var(--soft)}
+@media(max-width:900px){.wk{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="sec dark" id="work"><div class="wrap">
+  <span class="kick">FinalLayer · Senior Content Writer · Aug 2026 to now</span>
+  <h2>One desk, <em>five voices</em></h2>
+  <div class="wk">
+    <div class="phone" aria-label="Instagram-style grid of FinalLayer carousel covers"><div class="scr">
+      <div class="top"><span class="av">FL</span><div><b>finallayerai</b><small>Company page, CEO and founder accounts</small></div></div>
+      <div class="grid" id="pg"></div>
+    </div></div>
+    <div class="copy">
+      <p>On a normal day I'm a company, its CEO and two founders. Each one sounds different, posts on different platforms and talks to a different crowd. Mixing them up is not an option.</p>
+      <p>I plan their calendars a month out, write the carousels, Reels scripts, X threads and LinkedIn document posts, brief the designers, and answer the comments and DMs. Then I go through the analytics and change whatever isn't pulling its weight: the hook, the format or the time we post. Together these accounts have done millions of impressions.</p>
+      <ul class="accts">
+        <li><b>FinalLayer company pages</b><small>Instagram · X · LinkedIn · Showcase pages</small></li>
+        <li><b>FinalLayer's CEO</b><small>LinkedIn · Instagram · X</small></li>
+        <li><b>The FinalLayer newsletter</b><small>Email, every week</small></li>
+        <li><b>A founder in AI and open source</b><small>Instagram · LinkedIn</small></li>
+        <li><b>A founder in enterprise AI</b><small>LinkedIn · X</small></li>
+      </ul>
+    </div>
+  </div>
+</div></section>
+
+<style>
+#posts .head{display:flex;justify-content:space-between;align-items:end;gap:16px;flex-wrap:wrap}
+.rail{display:flex;gap:18px;overflow-x:auto;scroll-snap-type:x mandatory;padding:4px 2px 20px;margin-top:36px;scrollbar-width:thin}
+.pc{flex:none;width:min(280px,78vw);scroll-snap-align:start;border:1px solid var(--line);background:var(--bg);display:flex;flex-direction:column}
+.pc button{all:unset;display:block;height:250px;overflow:hidden;cursor:zoom-in;background:#0a2c35}
+.pc button:focus-visible{outline:2px solid var(--ink);outline-offset:-2px}
+.pc img{width:100%;height:100%;object-fit:cover;object-position:top}
+.pc .m{padding:16px 16px 20px;border-top:1px solid var(--line)}
+.pc .n{font:400 34px/1 var(--serif)}
+.pc .u{font-size:13.5px;color:var(--soft)}
+.pc b{display:block;margin-top:8px;font-size:14.5px;font-weight:600}
+.pc small{display:block;color:var(--soft);font-size:13.5px;line-height:1.4}
+</style>
+<section class="sec" id="posts"><div class="wrap">
+  <div class="head"><div><span class="kick">Posts that travelled</span><h2>Sixteen posts, <em>1.17M+</em> impressions and views</h2><p class="lede">Straight from each account's own analytics. Names and faces are blurred because these are client accounts. Tap a post to see the full screenshot.</p></div>
+  <div class="nb"><button type="button" data-r="pr" data-d="-1" aria-label="Previous post">←</button><button type="button" data-r="pr" data-d="1" aria-label="Next post">→</button></div></div>
+  <div class="rail" id="pr" tabindex="0" aria-label="Posts that travelled"></div>
+  <p style="font-size:15px;color:var(--soft)">More on <a href="https://www.instagram.com/finallayerai/p/DgPQkaWGuRg/" style="color:var(--ink)">FinalLayer's Instagram</a> and <a href="https://lnkd.in/p/gFcYn6WH" style="color:var(--ink)">LinkedIn</a>.</p>
+</div></section>
+
+<style>
+#analytics{background:var(--alt)}
+.ins{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));margin-top:40px;border-top:1px solid var(--ink)}
+.ins div{padding:22px 18px 8px 0}
+.ins div+div{padding-left:22px;border-left:1px solid var(--line)}
+.ins b{display:block;font:400 clamp(36px,4vw,54px)/1 var(--serif)}
+.ins span{display:block;font-size:14.5px;color:var(--soft);margin-top:8px;line-height:1.4}
+.shots{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px;margin-top:36px;align-items:start}
+.sh{background:var(--bg);border:1px solid var(--line)}
+.sh.w{grid-column:1/-1}
+.sh button{all:unset;display:block;width:100%;cursor:zoom-in;background:#0a2c35}
+.sh button:focus-visible{outline:2px solid var(--ink);outline-offset:-2px}
+.sh img{width:100%;height:auto}
+.sh figcaption{padding:14px 18px 16px;border-top:1px solid var(--line)}
+.sh figcaption b{display:block;font:400 21px var(--serif)}
+.sh figcaption small{display:block;font-size:14px;color:var(--soft);line-height:1.45}
+@media(max-width:900px){.ins{grid-template-columns:repeat(2,minmax(0,1fr))}.ins div:nth-child(3){padding-left:0;border-left:0}}
+.yr{margin-top:64px;padding-top:40px;border-top:1px solid var(--line)}
+.yr h3{font:400 clamp(28px,3.2vw,40px)/1.1 var(--serif)}.yr h3 em{font-style:italic}.yr-t>p{color:var(--soft);max-width:38em;margin-top:12px}
+@media(max-width:620px){.shots{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="sec" id="analytics"><div class="wrap">
+  <span class="kick">One account, up close</span>
+  <h2>What 90 days on LinkedIn <em>looks like</em></h2>
+  <p class="lede">A LinkedIn account I write for, September to December 2026. I'm showing the dashboards rather than describing them. Tap any screenshot to enlarge it.</p>
+  <div class="ins">
+    <div><b>160k</b><span>impressions on one post, 212x the account's median</span></div>
+    <div><b>+155%</b><span>rise in median impressions since August</span></div>
+    <div><b>11.2</b><span>posts a week, posting on 85 of 90 days</span></div>
+    <div><b>1.6x</b><span>reach when a post carries a product screenshot</span></div>
+  </div>
+  <div class="shots">
+    <figure class="sh w"><button type="button" data-src="proof/li-payoff.jpg" aria-label="Enlarge the payoff screenshot"><img src="proof/li-payoff.jpg" alt="Analytics panel showing posts with a product screenshot run 1.6x the usual reach, and a 90-day chart where the median rose 155% since August" loading="lazy"></button><figcaption><b>The payoff</b><small>Which formats lift reach, and the median climbing 155% over 90 days, across 240 posts.</small></figcaption></figure>
+    <figure class="sh"><button type="button" data-src="proof/li-post.jpg" aria-label="Enlarge the post analytics screenshot"><img src="proof/li-post.jpg" alt="Post analytics for a Dec 3, 2026 post: 160k impressions, 112k reach, 53 reactions, 17 saves, with a first-48-hours curve" loading="lazy"></button><figcaption><b>97 words, 160k impressions</b><small>A Breaking News Take from Dec 3. 112k reach, peaking at hour 11.</small></figcaption></figure>
+    <figure class="sh"><button type="button" data-src="proof/li-hours.jpg" aria-label="Enlarge the impressions per hour screenshot"><img src="proof/li-hours.jpg" alt="Bar charts of new impressions per hour after publishing, peaking near 15k an hour, and impressions over the last 48 hours" loading="lazy"></button><figcaption><b>Hour by hour</b><small>New impressions per hour after publishing, up to 15k an hour at the peak.</small></figcaption></figure>
+    <figure class="sh"><button type="button" data-src="proof/li-rhythm.jpg" aria-label="Enlarge the posting rhythm screenshot"><img src="proof/li-rhythm.jpg" alt="Posting rhythm: 11.2 posts a week, last post 1 day ago, longest gap 2 days, with a calendar heatmap by content pillar" loading="lazy"></button><figcaption><b>Showing up</b><small>Posted on 85 of 90 days. The longest gap was 2 days.</small></figcaption></figure>
+    <figure class="sh"><button type="button" data-src="proof/li-pillars.jpg" aria-label="Enlarge the pillar mix screenshot"><img src="proof/li-pillars.jpg" alt="Pillar mix table: Breaking News Takes 62 posts and 1M impressions, another pillar 53 posts and 665k, Entrepreneurship 20 posts and 86k" loading="lazy"></button><figcaption><b>Pillar mix</b><small>Breaking News Takes are 42% of posts but 57% of impressions, 1M in total.</small></figcaption></figure>
+  </div>
+  <div class="yr">
+    <div class="yr-t"><h3>And over a <em>full year</em></h3><p>LinkedIn's own analytics for an account I write for, December 2025 to December 2026. Almost all of the reach came from people who didn't follow the account yet.</p>
+      <div class="ins"><div><b>2.35M</b><span>impressions in 365 days, up 84% on the year before</span></div><div><b>895K</b><span>members reached, 92% from outside the network</span></div><div><b>9,260</b><span>engagements, including 1,951 comments</span></div><div><b>1.93M</b><span>impressions on the discovery panel, 88% out of network</span></div></div></div>
+    <div class="shots" style="margin-top:28px">
+      <figure class="sh"><button type="button" data-src="proof/li-year.jpg" aria-label="Enlarge the yearly content analytics screenshot"><img src="proof/li-year.jpg" alt="LinkedIn content analytics for 365 days: 2,347,958 impressions, up 84%, 895,375 members reached and 9,260 engagements" loading="lazy"></button><figcaption><b>365 days</b><small>2,347,958 impressions with the curve bending upward from August.</small></figcaption></figure>
+      <figure class="sh"><button type="button" data-src="proof/li-discovery.jpg" aria-label="Enlarge the discovery analytics screenshot"><img src="proof/li-discovery.jpg" alt="LinkedIn discovery analytics: 1,932,183 impressions, 781,196 members reached, 6,208 social engagements" loading="lazy"></button><figcaption><b>Discovery</b><small>1,932,183 impressions and 781,196 members reached, 6,208 engagements.</small></figcaption></figure>
+    </div>
+  </div>
+</div></section>
+
+<style>
+.cset{margin-top:44px}
+.ch{display:flex;justify-content:space-between;align-items:end;gap:12px;flex-wrap:wrap}
+.ch h3{font:400 clamp(22px,2.4vw,28px)/1.15 var(--serif)}
+.ch small{display:block;font-size:14.5px;color:var(--soft);margin-top:4px}
+.cr{display:flex;gap:12px;overflow-x:auto;scroll-snap-type:x mandatory;padding:14px;margin-top:16px;background:var(--alt);border:1px solid var(--line);border-radius:14px;scrollbar-width:thin}
+.cr img{flex:none;width:clamp(200px,23vw,250px);aspect-ratio:4/5;object-fit:cover;scroll-snap-align:start}
+</style>
+<section class="sec" id="feed"><div class="wrap">
+  <span class="kick">Carousels</span>
+  <h2>Slide by <em>slide</em></h2>
+  <p class="lede">Two FinalLayer carousels. One explains a news story fast, with a source on every slide. The other is a small, true story from inside the office.</p>
+  <div class="cset"><div class="ch"><div><h3>An AI safety researcher wrote his family a letter</h3><small>Instagram · 6 slides · news explainer</small></div><div class="nb"><button type="button" data-r="c1" data-d="-1" aria-label="Previous slide">←</button><button type="button" data-r="c1" data-d="1" aria-label="Next slide">→</button></div></div>
+    <div class="cr" id="c1" tabindex="0" aria-label="AI safety carousel slides"></div></div>
+  <div class="cset"><div class="ch"><div><h3>We spent Thanksgiving writing thank-you notes</h3><small>LinkedIn document carousel · 7 slides · team culture</small></div><div class="nb"><button type="button" data-r="c2" data-d="-1" aria-label="Previous slide">←</button><button type="button" data-r="c2" data-d="1" aria-label="Next slide">→</button></div></div>
+    <div class="cr" id="c2" tabindex="0" aria-label="Thanksgiving carousel slides"></div></div>
+</div></section>
+
+<style>
+.tiles{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));margin-top:44px;border-top:1px solid var(--ink)}
+.tiles div{padding:22px 18px 8px 0}
+.tiles div+div{padding-left:22px;border-left:1px solid var(--line)}
+.tiles b{display:block;font:400 clamp(36px,4vw,54px)/1 var(--serif)}
+.tiles span{display:block;font-size:14.5px;color:var(--soft);margin-top:8px;line-height:1.4}
+.viz{display:grid;grid-template-columns:minmax(0,1.45fr) minmax(0,1fr);gap:18px;margin-top:40px}
+.vc{border:1px solid var(--line);padding:24px}
+.vc h3{font:400 24px var(--serif)}
+.vc>p{color:var(--soft);font-size:14px;margin:4px 0 8px}
+.vg{font-size:13.5px;font-weight:600;display:flex;align-items:center;gap:8px;margin:18px 0 4px}
+.vg i{width:12px;height:12px;display:block;flex:none}
+.br{display:grid;grid-template-columns:minmax(0,10.5em) minmax(0,1fr) 3.6em;gap:6px 14px;align-items:center;padding:6px 0}
+.br .l{font-size:14.5px;line-height:1.3}
+.br .l small{display:block;color:var(--soft);font-size:13px}
+.br .t{height:10px;background:var(--alt)}
+.br .t b{display:block;height:100%;background:var(--sky)}
+.br .t b.o{background:var(--ink)}
+.br .v{font:400 20px/1 var(--serif);text-align:right}
+.prj{margin-top:44px;border-top:1px solid var(--ink)}
+.pr{display:grid;grid-template-columns:6.5em minmax(0,1.4fr) minmax(0,1.2fr);gap:8px 24px;padding:22px 0;border-bottom:1px solid var(--line)}
+.pr .k{font:400 32px/1 var(--serif)}
+.pr h3{font-size:16.5px}
+.pr .p{font-size:13.5px;color:var(--soft);margin-top:4px;display:block}
+.pr ul{padding-left:18px;font-size:14.5px;color:var(--soft)}
+.pr .lk{grid-column:2/-1;display:flex;gap:6px 18px;flex-wrap:wrap;font-weight:600;font-size:13.5px}
+@media(max-width:1000px){.viz{grid-template-columns:minmax(0,1fr)}.tiles{grid-template-columns:repeat(2,minmax(0,1fr))}.tiles div:nth-child(3){padding-left:0;border-left:0}}
+@media(max-width:620px){.pr{grid-template-columns:minmax(0,1fr)}.pr .lk{grid-column:1}.br{grid-template-columns:minmax(0,1fr) 3.6em}.br .l{grid-column:1/-1}}
+</style>
+<style>
+#cases{background:var(--alt);border-top:1px solid var(--line)}
+.case{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:clamp(28px,5vw,72px);align-items:center;margin-top:64px}
+.case:nth-of-type(even) .ct{order:2}
+.case h3{font:400 clamp(28px,3.2vw,40px)/1.1 var(--serif)}
+.case h3 em{font-style:italic}
+.case .who{font-size:14px;font-weight:600;color:var(--soft);display:block;margin-bottom:10px}
+.case p{color:var(--soft);margin-top:14px;max-width:34em}
+.nums{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));margin-top:24px;border-top:3px solid var(--sky)}
+.nums div{padding:16px 14px 0 0}
+.nums div+div{padding-left:14px;border-left:1px solid var(--line)}
+.nums b{display:block;font:400 clamp(30px,3.2vw,42px)/1 var(--serif)}
+.nums span{display:block;font-size:13.5px;color:var(--soft);margin-top:6px;line-height:1.4}
+.cm{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;align-items:start}
+.cm.one{grid-template-columns:minmax(0,1fr);max-width:380px;justify-self:center;width:100%}
+.cm figure{background:var(--bg);border:1px solid var(--line);border-radius:18px;overflow:hidden}
+.cm button{all:unset;display:block;width:100%;cursor:zoom-in}
+.cm button:focus-visible{outline:2px solid var(--ink);outline-offset:-2px}
+.cm img,.cm video{width:100%;height:auto;display:block}
+.cm figcaption{font-size:13px;color:var(--soft);padding:10px 14px}
+.cm .tall{grid-row:span 2}
+.cm .stack{display:grid;gap:14px}
+@media(max-width:900px){.case{grid-template-columns:minmax(0,1fr)}.case:nth-of-type(even) .ct{order:0}}
+</style>
+<section class="sec" id="cases"><div class="wrap">
+  <span class="kick">Reels, local brands and live events</span>
+  <h2>Off LinkedIn, <em>on the ground</em></h2>
+  <p class="lede">Not everything I write lives in a feed of founders. Some of it is a reel for a badminton arena, a salon's Instagram, or a conversation filmed on an expo floor.</p>
+
+  <div class="case">
+    <div class="ct"><span class="who">Jubilee Arena · Instagram Reels</span><h3>Reels that got <em>watched</em></h3>
+      <p>Short-form video for a badminton arena: the reveal, the walkthroughs, the player reviews and the "grab a paddle and start playing" hooks. Two of the reels passed 300K views.</p>
+      <div class="nums"><div><b>351K</b><span>views on the top reel</span></div><div><b>310K</b><span>views on the second</span></div><div><b>162K</b><span>views on the third</span></div></div></div>
+    <div class="cm one"><figure><button type="button" data-src="cases/jubilee-reels.jpg" aria-label="Enlarge the Jubilee Arena reels grid"><img src="cases/jubilee-reels.jpg" alt="Jubilee Arena Instagram reels grid with views of 351K, 310K, 162K, 14.2K, 12.5K and 11.9K" loading="lazy"></button><figcaption>The reels tab, views as shown by Instagram</figcaption></figure></div>
+  </div>
+
+  <div class="case">
+    <div class="ct"><span class="who">Toni&amp;Guy Bandlaguda · Instagram and Google</span><h3>A salon people <em>find</em> and book</h3>
+      <p>Instagram posts about colour, cuts and the salon itself, written to fill chairs. The Google Business Profile sits at a perfect 5.0 from 65 reviews.</p>
+      <div class="nums"><div><b>11.3K</b><span>Instagram views in 30 days, up 22%</span></div><div><b>+14%</b><span>followers in the same 30 days</span></div><div><b>5.0</b><span>stars from 65 Google reviews</span></div></div></div>
+    <div class="cm">
+      <figure class="tall"><button type="button" data-src="cases/tg-grid.jpg" aria-label="Enlarge the Toni&amp;Guy Instagram grid"><img src="cases/tg-grid.jpg" alt="Toni and Guy Bandlaguda Instagram profile with 11.3K views in the last 30 days and a grid of posts" loading="lazy"></button></figure>
+      <figure><button type="button" data-src="cases/tg-insights.jpg" aria-label="Enlarge the Toni&amp;Guy Instagram insights"><img src="cases/tg-insights.jpg" alt="Instagram dashboard: 11,322 views, up 22%, 168 followers, up 14.3%, 21 net new followers" loading="lazy"></button></figure>
+      <figure><button type="button" data-src="cases/tg-listing.jpg" aria-label="Enlarge the Toni&amp;Guy Google listing"><img src="cases/tg-listing.jpg" alt="Google Business Profile for Toni and Guy Bandlaguda, rated 5.0 from 65 reviews with 112 customer interactions" loading="lazy"></button></figure>
+    </div>
+  </div>
+
+  <div class="case">
+    <div class="ct"><span class="who">Zibcha · Finbridge Expo 2026, HITEX Hyderabad</span><h3>Taking the brand <em>to the floor</em></h3>
+      <p>Zibcha had a stall at the Finbridge Trading and Investing Expo. I handled their Instagram around the event, and this conversation was filmed right at the stand. The posts brought people to the stall. The video took the stall back to Instagram.</p>
+      <div class="nums"><div><b>32.8K</b><span>views on one post, reaching 26.4K accounts</span></div><div><b>+425%</b><span>Instagram views in 30 days, 11.8K in total</span></div><div><b>+311%</b><span>followers in 30 days, 165 new</span></div></div></div>
+    <div class="cm">
+            <figure><video controls preload="none" playsinline poster="cases/zibcha-expo.jpg" aria-label="Interview at the Zibcha stall, Finbridge Expo 2026"><source src="cases/zibcha-expo.mp4" type="video/mp4"></video><figcaption>In conversation with Lahari at the Zibcha stall. Tap to play, with sound.</figcaption></figure>
+        <figure><button type="button" data-src="cases/zibcha-post.jpg" aria-label="Enlarge the Zibcha post insights"><img src="cases/zibcha-post.jpg" alt="Instagram post insights: 32,844 views, 26,368 reach, 49 interactions and 27 profile visits" loading="lazy"></button><figcaption>One post: 32,844 views</figcaption></figure>
+        <figure><button type="button" data-src="cases/zibcha-30d.jpg" aria-label="Enlarge Zibcha's 30-day Instagram dashboard"><img src="cases/zibcha-30d.jpg" alt="Instagram dashboard, 30 days: 11,829 views, up 425%, 218 followers, up 311.3%, 165 net new followers" loading="lazy"></button><figcaption>Last 30 days</figcaption></figure>
+        <figure><button type="button" data-src="cases/zibcha-14d.jpg" aria-label="Enlarge Zibcha's 14-day Instagram dashboard"><img src="cases/zibcha-14d.jpg" alt="Instagram dashboard, 14 days: 11,317 views, up 2,132.1%, 218 followers, up 251.6%, 156 net new followers" loading="lazy"></button><figcaption>Last 14 days</figcaption></figure>
+    </div>
+  </div>
+</div></section>
+
+<section class="sec" id="seo" style="border-top:1px solid var(--line)"><div class="wrap">
+  <span class="kick">Zenwork · Copywriter and SEO · Jun 2024 to May 2025</span>
+  <h2>Where I learned SEO <em>properly</em></h2>
+  <p class="lede">I wrote for three tax software brands: Tax1099, EZ2290 and 1099 Online. Filing deadlines don't go viral. But people search for them every single season, and that turned out to be the whole point. Every page went into GA, Search Console and SEMrush, and I rewrote whatever wasn't earning its place.</p>
+  <div class="tiles">
+    <div><b>+170%</b><span>organic traffic on the Growth Lab case study in 12 months</span></div>
+    <div><b>190+</b><span>pages written: 54 state, 60+ payroll and 80+ product pages</span></div>
+    <div><b>30,000</b><span>glossary keywords across 500+ topics</span></div>
+    <div><b>65%</b><span>of target keywords ranked on page one</span></div>
+  </div>
+  <div class="viz">
+    <div class="vc"><h3>What moved</h3><p>Lift reported per project, on one shared scale (0 to 180%).</p>
+      <div class="vg"><i style="background:var(--ink)"></i>Organic traffic</div>
+      <div class="br"><div class="l">Growth Lab case study<small>12 months</small></div><div class="t"><b style="width:94.4%"></b></div><div class="v">+170%</div></div>
+      <div class="br"><div class="l">1099 holiday checklist blog<small>90 days</small></div><div class="t"><b style="width:77.8%"></b></div><div class="v">+140%</div></div>
+      <div class="br"><div class="l">54 Tax1099 state pages<small>6 months</small></div><div class="t"><b style="width:61.1%"></b></div><div class="v">+110%</div></div>
+      <div class="vg"><i style="background:color-mix(in srgb,var(--ink) 40%,transparent)"></i>Signups and conversions</div>
+      <div class="br"><div class="l">Growth Lab case study<small>Signup conversion rate</small></div><div class="t"><b class="o" style="width:22.2%"></b></div><div class="v">+40%</div></div>
+      <div class="br"><div class="l">1099 Online revamp<small>Free trial conversions</small></div><div class="t"><b class="o" style="width:10%"></b></div><div class="v">+18%</div></div>
+      <div class="br"><div class="l">EZ2290 blog<small>Signups</small></div><div class="t"><b class="o" style="width:8.3%"></b></div><div class="v">+15%</div></div>
+      <div class="br"><div class="l">60+ payroll pages<small>Signups</small></div><div class="t"><b class="o" style="width:6.7%"></b></div><div class="v">+12%</div></div>
+    </div>
+    <div class="vc"><h3>How readers behaved</h3><p>Engagement change on pages I wrote or rewrote (0 to 25%).</p>
+      <div class="vg"><i style="background:var(--ink)"></i>Up</div>
+      <div class="br"><div class="l">Time on page<small>1099 Online</small></div><div class="t"><b style="width:100%"></b></div><div class="v">+25%</div></div>
+      <div class="br"><div class="l">Session duration<small>EZ2290</small></div><div class="t"><b style="width:80%"></b></div><div class="v">+20%</div></div>
+      <div class="vg"><i style="background:color-mix(in srgb,var(--ink) 40%,transparent)"></i>Down (lower is better)</div>
+      <div class="br"><div class="l">Bounce rate<small>EZ2290</small></div><div class="t"><b class="o" style="width:48%"></b></div><div class="v">-12%</div></div>
+      <div class="br"><div class="l">Bounce rate<small>1099 Online</small></div><div class="t"><b class="o" style="width:32%"></b></div><div class="v">-8%</div></div>
+      <p style="font-size:14px;color:var(--soft);margin-top:18px">Product pages also converted at 22% during tax season, and my influencer pitch brought 10 creators on board.</p>
+    </div>
+  </div>
+  <div class="prj">
+    <div class="pr"><div class="k">+140%</div><div><h3>The Ultimate 1099 Filing Checklist for the Holidays</h3><span class="p">Blog · Tax1099</span></div><ul><li>180+ qualified leads in 90 days</li><li>Page one for searches like "how to file 1099"</li><li>A 2,500-word guide with a checklist and onboarding template</li></ul><div class="lk"><a href="https://www.tax1099.com/blog/the-ultimate-sme-1099-filing-checklist-for-the-holidays/">Read the post ↗</a></div></div>
+    <div class="pr"><div class="k">+15%</div><div><h3>Adding a heavy vehicle to your fleet? File a 2290 form</h3><span class="p">Blog · EZ2290</span></div><ul><li>+20% session duration, -12% bounce rate</li><li>1,500-word articles built on real examples</li></ul><div class="lk"><a href="https://www.ez2290.com/blog/file-a-2290-form/">Read the post ↗</a><a href="https://www.ez2290.com/blog/when-is-2290-due-for-2024/">2290 due dates ↗</a><a href="https://www.ez2290.com/">Homepage ↗</a></div></div>
+    <div class="pr"><div class="k">+18%</div><div><h3>1099 Online homepage and form pages</h3><span class="p">Website copy · 1099 Online</span></div><ul><li>-8% bounce rate, +25% time on page</li><li>A copy audit, then a clearer structure that leads with benefits</li></ul><div class="lk"><a href="https://www.1099online.com/">Homepage ↗</a><a href="https://www.1099online.com/form-1099-nec-deadline">NEC deadline ↗</a><a href="https://www.1099online.com/irs-tin-matching-service">TIN matching ↗</a></div></div>
+    <div class="pr"><div class="k">+110%</div><div><h3>State, payroll, 1099-DA and product landing pages</h3><span class="p">Landing pages · Tax1099</span></div><ul><li>54 state pages: +110% organic traffic in 6 months</li><li>60+ payroll pages: +12% signups</li><li>80+ product pages: 22% conversion in tax season</li></ul><div class="lk"><a href="https://www.tax1099.com/1099-da/">1099-DA ↗</a><a href="https://www.tax1099.com/state-filing/alaska-1099-filing-requirements">State page ↗</a><a href="https://www.tax1099.com/state-payroll-tax-forms/e-file-arizona-payroll-tax-online">Payroll page ↗</a></div></div>
+    <div class="pr"><div class="k">+170%</div><div><h3>From manual to modern: Growth Lab Financials with Tax1099</h3><span class="p">Case study · Tax1099</span></div><ul><li>Page one for 12+ keywords, including "best 1099 software"</li><li>+40% signup conversion rate</li><li>SEO audit, link building and monthly reports</li></ul><div class="lk"><a href="https://www.tax1099.com/customer-stories/1099-e-filing-automation-for-accounting-services-growthlab">Read the case study ↗</a></div></div>
+    <div class="pr"><div class="k">30,000</div><div><h3>The Tax1099 glossary</h3><span class="p">Glossary · Tax1099</span></div><ul><li>500+ topics, long-tail and niche terms</li><li>Keyword research, topic mapping and writing the entries</li></ul><div class="lk"><a href="https://www.tax1099.com/glossary/">Browse the glossary ↗</a></div></div>
+  </div>
+</div></section>
+
+<style>
+.li{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(32px,6vw,96px);align-items:center}
+.li figure img{width:100%}
+.li figcaption{font-size:13.5px;color:var(--soft);margin-top:10px}
+.arts{list-style:none;padding:0;margin-top:30px;border-top:1px solid var(--ink)}
+.arts li{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:14px;padding:15px 0;border-bottom:1px solid var(--line);align-items:baseline}
+.arts .t{font:400 clamp(19px,1.9vw,22px)/1.3 var(--serif);color:var(--ink)}
+.arts a,.arts em{font-weight:600;font-size:14px;font-style:normal;white-space:nowrap}
+.arts em{color:var(--soft)}
+@media(max-width:900px){.li{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="sec dark" id="linkedin"><div class="wrap"><div class="li">
+  <figure><img src="img/linkedin-wall.jpg" alt="Shalini Medishetty standing in front of the LinkedIn logo wall at the LinkedIn office" loading="lazy" width="1200" height="671"><figcaption>The LinkedIn office. Yes, I got the photo everyone gets.</figcaption></figure>
+  <div>
+    <span class="kick">Cognizant, for LinkedIn · Aug 2025 to Feb 2026</span>
+    <h2>Writing for LinkedIn, <em>on</em> LinkedIn</h2>
+    <p class="lede">As an IOA Tech Digital Content Writer I wrote and edited career advice for LinkedIn's Get Hired and Get Ahead pages, the kind people read the night before they ask for a raise. I also reviewed and proofread drafts from newer writers on the team.</p>
+    <ul class="arts">
+      <li><span class="t">Master work-life balance in 2025</span><a href="https://www.linkedin.com/pulse/what-work-life-balance-why-important-get-ahead-by-linkedin-news">Read ↗</a></li>
+      <li><span class="t">How to highlight transferable skills when switching careers</span><em>On LinkedIn</em></li>
+      <li><span class="t">How to ask for a raise or promotion</span><a href="https://www.linkedin.com/pulse/how-ask-raise-andor-promotion-get-ahead-by-linkedin-news">Read ↗</a></li>
+      <li><span class="t">What to know about bereavement leave at work</span><a href="https://www.linkedin.com/pulse/what-know-bereavement-leave-workplace-get-ahead-by-linkedin-news-3wcue">Read ↗</a></li>
+      <li><span class="t">How to leave a job and resign professionally</span><a href="https://www.linkedin.com/pulse/how-leave-job-resign-professionally-get-ahead-by-linkedin-news-jwjze">Read ↗</a></li>
+    </ul>
+  </div>
+</div></div></section>
+
+<style>
+.path{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));margin-top:48px;border-top:1px solid var(--ink)}
+.path div{padding:20px 16px 0 0;font-size:15px;line-height:1.4}
+.path div+div{padding-left:16px;border-left:1px solid var(--line)}
+.path b{display:block;font:400 34px/1 var(--serif);margin-bottom:10px}
+.two{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px 48px;margin-top:40px}
+.two ul{padding-left:18px;font-size:15.5px;color:var(--soft)}
+.two li+li{margin-top:8px}
+@media(max-width:820px){.path{grid-template-columns:repeat(2,minmax(0,1fr))}.path div,.path div+div{padding:18px 14px 14px 0;border-left:0;border-bottom:1px solid var(--line)}.two{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="sec" id="elevate"><div class="wrap">
+  <span class="kick">EB1A · Content Writer · Feb to May 2026</span>
+  <h2>When content becomes <em>a system</em></h2>
+  <p class="lede">At EB1A I wrote copy for 6 of their 7 product websites and ran the social calendars on LinkedIn, Instagram, Facebook and X. I also worked on ELEVATE AI, a platform that researches, drafts, checks and publishes content, then hands the leads to a sales funnel. My part was the content strategy and the knowledge base the AI assistant and voice agents learn from.</p>
+  <div class="path">
+    <div><b>Research</b>Trends and keywords</div>
+    <div><b>Draft</b>Copy shaped for each platform</div>
+    <div><b>Check</b>Six compliance layers</div>
+    <div><b>Publish</b>Across six platforms</div>
+    <div><b>3X</b>More qualified leads at the end of it</div>
+  </div>
+  <div class="two"><ul><li>Helped shape the content and marketing strategy from start to finish.</li><li>Supported the AI Marketing OS, the multi-agent engine that researches, drafts, reviews and schedules posts.</li></ul><ul><li>Worked on the Sales Funnel OS: lead capture, WhatsApp and email nurture, and consultation booking.</li><li>Wrote the knowledge base itself: BDM scripts, EB1A references and objection handlers.</li></ul></div>
+</div></section>
+
+<style>
+#brands{background:var(--alt)}
+.fr{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));margin-top:44px;border-top:1px solid var(--ink);border-left:1px solid var(--line)}
+.fr article{padding:22px 20px 26px;border-right:1px solid var(--line);border-bottom:1px solid var(--line)}
+.fr .ty{font-size:13px;font-weight:600;color:var(--soft)}
+.fr h3{font:400 25px/1.1 var(--serif);margin:10px 0 8px}
+.fr p{font-size:14.5px;color:var(--soft)}
+.fr .tg{font-weight:600;font-size:13.5px;margin-top:10px}
+.fr .full{grid-column:1/-1;background:var(--alt);box-shadow:inset 0 4px 0 var(--sky)}
+@media(max-width:1000px){.fr{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:560px){.fr{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="sec" id="brands"><div class="wrap">
+  <span class="kick">Freelance</span>
+  <h2>From the neighbourhood <em>meat shop</em> to SaaS</h2>
+  <p class="lede">Freelance work I took on alongside full-time jobs. Very different audiences, same question every time: what would make this person stop and read?</p>
+  <div class="fr">
+    <article><span class="ty">Retail · Food</span><h3>Anvi Chicken Mart</h3><p>Instagram posts and captions written to turn a local meat shop's customers into regulars.</p></article>
+    <article><span class="ty">Supermarkets · 2022</span><h3>Vijetha Supermarkets</h3><p>Offers, festive campaigns and store promotions for a Hyderabad supermarket chain.</p><div class="tg"><a href="https://www.instagram.com/vijethasupermarkets/">View profile ↗</a></div></article>
+    <article><span class="ty">Startup</span><h3>Zibcha</h3><p>Website copy, brand socials, the company LinkedIn page, posts for the leadership team and their Finbridge Expo 2026 campaign.</p></article>
+    <article><span class="ty">Beauty · Salon</span><h3>Toni&amp;Guy</h3><p>Instagram content about styles, services and salon life. 11.3K views in 30 days and a 5.0 Google rating.</p><div class="tg"><a href="#cases">See the numbers ↓</a></div></article>
+    <article><span class="ty">Skincare</span><h3>Skinska</h3><p>Instagram and website copy that says the same thing about the product in both places.</p></article>
+    <article><span class="ty">Manufacturing</span><h3>Supreme Pipes</h3><p>Campaigns that made a technical product easy to understand and easy to trust.</p></article>
+    <article><span class="ty">Sports · Reels</span><h3>Jubilee Arena</h3><p>Instagram Reels for a badminton arena. The top two passed 300K views each.</p><div class="tg"><a href="#cases">See the reels ↓</a></div></article>
+    <article class="full"><span class="ty">IT · SaaS</span><h3>Three IT and SaaS brands</h3><p>Instagram carousels that explain features, use cases and industry news to B2B buyers.</p></article>
+  </div>
+</div></section>
+
+<style>
+.tl{margin-top:44px;border-top:1px solid var(--ink)}
+.row{display:grid;grid-template-columns:11em minmax(0,1fr) minmax(0,1.5fr);gap:8px 28px;padding:22px 0;border-bottom:1px solid var(--line)}
+.row .d{font-size:14px;color:var(--soft);padding-top:4px}
+.row h3{font:400 24px/1.15 var(--serif)}
+.row .co{font-size:14.5px;font-weight:600;margin-top:4px;display:block}
+.row ul{padding-left:18px;font-size:15px;color:var(--soft)}
+.row li+li{margin-top:4px}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:18px}
+.club{display:grid;grid-template-columns:minmax(0,200px) minmax(0,1fr);gap:clamp(24px,4vw,56px);align-items:center;margin-top:64px;padding:clamp(24px,3vw,40px);background:var(--alt);border:1px solid var(--line);border-radius:20px;box-shadow:inset 0 4px 0 var(--sky)}
+.club img{width:100%;height:auto;max-width:200px;border-radius:16px;background:#fff}
+.club h3{font:400 clamp(28px,3vw,38px)/1.1 var(--serif)}.club h3 em{font-style:italic}
+.club p{color:var(--soft);margin-top:12px;max-width:40em}
+.club .motto{font:italic 400 22px var(--serif);color:var(--ink)}
+@media(max-width:620px){.club{grid-template-columns:minmax(0,1fr)}.club img{max-width:150px}}
+.chips span{border:1px solid var(--line);padding:5px 14px;font-size:14px}
+@media(max-width:820px){.row{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="sec" id="journey"><div class="wrap">
+  <span class="kick">Experience</span>
+  <h2>Where I've <em>worked</em></h2>
+  <div class="tl">
+    <div class="row"><span class="d">Aug 2026 – now</span><div><h3>Senior Content Writer</h3><span class="co">FinalLayer</span></div><ul><li>Company pages, the CEO's personal brand, a weekly newsletter and two founder accounts, all at once.</li><li>Millions of impressions across all of them.</li></ul></div>
+    <div class="row"><span class="d">Feb – May 2026</span><div><h3>Content Writer</h3><span class="co">EB1A</span></div><ul><li>Copy for 6 of 7 product websites, plus social calendars on four platforms.</li><li>Newsletters, campaign landing pages and the ELEVATE AI platform.</li></ul></div>
+    <div class="row"><span class="d">Aug 2025 – Feb 2026</span><div><h3>IOA Tech Digital Content Writer</h3><span class="co">Cognizant, for LinkedIn</span></div><ul><li>Wrote and edited LinkedIn's Get Hired and Get Ahead career pages.</li><li>Reviewed and proofread work from junior writers.</li></ul></div>
+    <div class="row"><span class="d">Jun 2024 – May 2025</span><div><h3>Copy Writer</h3><span class="co">Zenwork</span></div><ul><li>Copy for 6 of 7 product websites, plus blogs, newsletters and social posts.</li><li>SEO refreshes with GA, GSC and SEMrush, and an influencer campaign that signed 10 creators.</li></ul></div>
+    <div class="row"><span class="d">Jan – Jun 2024</span><div><h3>Content Creator</h3><span class="co">Deepijatel</span></div><ul><li>Websites, blogs, case studies, newsletters, and social creatives I designed myself in Canva and Adobe.</li></ul></div>
+    <div class="row"><span class="d">Jul 2022 – Jan 2024</span><div><h3>New Associate, Content</h3><span class="co">Accenture</span></div><ul><li>Facebook brand awareness campaigns measured with Brand Lift, and the copy on the campaign posters.</li></ul></div>
+  </div>
+  <div class="club">
+    <img src="img/logos/challengers-lg.png" alt="Challengers Badminton Club logo: Mission I'm'possible" loading="lazy" width="326" height="347">
+    <div>
+      <span class="kick">Off the clock</span>
+      <h3>I also run <em>badminton events</em></h3>
+      <p>I'm one of the organisers of Challengers Badminton Club. That means planning the events, getting players signed up and on court, keeping the schedule moving on the day, and telling the story of it all afterwards. Turns out a tournament draw and a content calendar need the same thing: someone who keeps every moving part on time.</p>
+      <p class="motto">Mission I'm'possible.</p>
+    </div>
+  </div>
+  <h3 style="font:400 26px var(--serif);margin-top:56px">Communities and the toolkit</h3>
+  <p style="color:var(--soft);margin-top:6px;max-width:40em">Besides the club, I'm part of T-Hub's School Innovation Challenge, the ProductTank Hyderabad community at ISB, and a few of the city's startup groups.</p>
+  <div class="chips"><span>SEO and content strategy</span><span>AEO and GEO</span><span>Keyword research</span><span>On-page optimisation</span><span>GA4 and GSC</span><span>SEMrush</span><span>Performance analytics</span><span>Canva</span><span>Adobe Photoshop</span><span>Adobe Creative Suite</span><span>AI video creation and editing</span><span>Prompt engineering</span><span>AI digital marketing</span><span>Client acquisition</span><span>Relationship management</span></div>
+</div></section>
+
+<style>
+#contact h2{font-size:clamp(46px,7.6vw,108px);max-width:11em}
+#contact p{font-size:clamp(17px,1.6vw,20px);max-width:32em;margin-top:24px;color:var(--soft)}
+#contact .btns{display:flex;gap:12px;flex-wrap:wrap;margin-top:34px}
+#contact .mail{margin-top:22px;font-size:15px;color:var(--soft);user-select:all;overflow-wrap:anywhere}
+footer{background:var(--bg);color:var(--soft);border-top:1px solid var(--line)}
+footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;padding-block:22px;font-size:14px}
+</style>
+<div class="tick rev" aria-hidden="true"><div id="tk2"></div></div>
+<section class="sec dark" id="contact"><div class="wrap">
+  <span class="kick">Contact · Senior Content &amp; Brand Specialist</span>
+  <h2>Got something that <em>needs writing?</em></h2>
+  <p>I'm open to full-time roles, freelance projects and ghostwriting, in India or anywhere else. Email me and I'll reply with a few ideas for your accounts, not a sales deck.</p>
+  <div class="btns"><a class="btn" href="mailto:Shalinimedishetty@gmail.com">Email me</a><button class="btn o" id="cp" type="button">Copy email</button><a class="btn o" href="https://www.linkedin.com/in/ishalinimedishetty">LinkedIn ↗</a></div>
+  <p class="mail">Shalinimedishetty@gmail.com · Hyderabad, India</p>
+</div></section>
+<footer><div class="wrap"><span>© 2026 Shalini Medishetty · Senior Content &amp; Brand Specialist</span><a href="#top">Back to top ↑</a></div></footer>
+
+<style>
+.lb{position:fixed;inset:0;background:rgba(5,42,51,.94);display:none;align-items:center;justify-content:center;padding:24px;z-index:50;cursor:zoom-out}
+.lb.on{display:flex}
+.lb img{max-width:min(860px,100%);max-height:100%;object-fit:contain}
+.lb button{position:absolute;top:14px;right:14px;min-width:46px;min-height:46px;border-radius:50%;border:0;background:var(--sky);color:var(--deep);font-size:24px;cursor:pointer}
+</style>
+<div class="lb" id="lb" role="dialog" aria-modal="true" aria-label="Image preview"><button type="button" id="lbx" aria-label="Close">×</button><img id="lbi" alt=""></div>
+
+<script>{
+const $=id=>document.getElementById(id);
+const T=["Brand strategy","Ghostwriting for founders","CEO personal brands","LinkedIn","X","Instagram","Short-form video scripts","Long-form video scripts","Storytelling","Creative writing"];
+$('tk').innerHTML=[...T,...T].map(t=>`<span>${t}</span>`).join('');
+$('pg').innerHTML=["ai-1","tg-1","ai-3","tg-3","ai-4","tg-7","ai-5","tg-4","ai-6"].map(f=>`<img src="car/${f}.jpg" alt="" loading="lazy">`).join('');
+const P=[
+["post-google","414,823","impressions","A founder client","LinkedIn · Google's model momentum"],
+["post-ceo-ig","171K","views","FinalLayer's CEO","Instagram carousel · executives after a scandal"],
+["post-google-account","90,724","impressions","A founder client","LinkedIn · a frozen Google account and the tenant economy"],
+["post-remote-work","81,030","impressions","A leadership client","LinkedIn · Canada's remote work numbers"],
+["post-jpmorgan","79,616","impressions","A founder client","LinkedIn · JPMorgan, AI agents and cyber risk"],
+["post-anthropic","70,778","impressions","A founder client","LinkedIn · Who owns Anthropic?"],
+["post-salesforce","63,128","impressions","A founder client","LinkedIn · Salesforce stops reporting AI revenue"],
+["post-openai","47,920","impressions","A founder client","LinkedIn · OpenAI's billing reset"],
+["post-aws","43,350","impressions","A product leader client","LinkedIn · AWS and AI-written proofs"],
+["mi-infosys","41,503","organic impressions","Marketing Insights from Indian Startups","LinkedIn page · the Infosys origin story"],
+["post-olympics","37,414","impressions","A founder client","LinkedIn · LA's half-built Olympic towers"],
+["post-cursor","20,549","impressions","A founder client","LinkedIn · OpenAI, Cursor and the $60B deal"],
+["post-silicon","12,776","impressions","A founder client","LinkedIn · Elon's silicon debate"],
+["zibcha","1,168","organic impressions","Zibcha","LinkedIn page · NRI finances across two countries"],
+["post-nvidia","664","likes, 11 comments","A founder client","Instagram carousel · NVIDIA and Jensen Huang"],
+["fl-threads","8","slide carousel","FinalLayer","Instagram · Threads hits 500M users. Should B2B care?"]];
+$('pr').innerHTML=P.map(p=>`<article class="pc"><button type="button" data-src="proof/${p[0]}.jpg" aria-label="Open post: ${p[4]}"><img src="proof/${p[0]}.jpg" alt="Screenshot of a post: ${p[4]}" loading="lazy"></button><div class="m"><span class="n">${p[1]}</span> <span class="u">${p[2]}</span><b>${p[3]}</b><small>${p[4]}</small></div></article>`).join('');
+const slides=(id,pre,n,name)=>{$(id).innerHTML=Array.from({length:n},(_,i)=>`<img src="car/${pre}-${i+1}.jpg" alt="${name} carousel, slide ${i+1} of ${n}" loading="lazy">`).join('')};
+slides('c1','ai',6,'AI safety');slides('c2','tg',7,'Thanksgiving');
+const lb=$('lb'),li=$('lbi');
+document.addEventListener('click',e=>{const b=e.target.closest('button[data-src]');if(!b)return;li.src=b.dataset.src;li.alt=b.querySelector('img').alt;lb.classList.add('on');$('lbx').focus()});
+const close=()=>lb.classList.remove('on');
+lb.addEventListener('click',close);
+document.addEventListener('keydown',e=>{if(e.key==='Escape')close()});
+const step=r=>{const i=r.firstElementChild;return i?i.getBoundingClientRect().width+16:300};
+document.querySelectorAll('.nb button').forEach(b=>b.addEventListener('click',()=>{const r=$(b.dataset.r);r.scrollBy({left:step(r)*b.dataset.d,behavior:'smooth'})}));
+document.querySelectorAll('.rail,.cr').forEach(r=>r.addEventListener('keydown',e=>{if(e.key==='ArrowRight'||e.key==='ArrowLeft'){e.preventDefault();r.scrollBy({left:e.key==='ArrowRight'?step(r):-step(r),behavior:'smooth'})}}));
+const btn=$('cp');
+btn.addEventListener('click',()=>{const done=t=>{btn.textContent=t;setTimeout(()=>btn.textContent='Copy email',1800)};
+try{navigator.clipboard.writeText('Shalinimedishetty@gmail.com').then(()=>done('Copied'),()=>done('Select the address below'))}catch(e){done('Select the address below')}});
+const hd=document.querySelector('header');addEventListener('scroll',()=>hd.classList.toggle('sc',scrollY>20),{passive:true});
+const lg=(f,a)=>`<img src="img/logos/${f}.png" alt="${a}" loading="lazy">`;
+const B1=[[lg('accenture','Accenture'),'<em>for</em>',lg('facebook','Facebook')],['<b>Cognizant</b>','<em>for</em>',lg('linkedin','LinkedIn')],[lg('zenwork','Zenwork')],[lg('tax1099','Tax1099 by Zenwork')],[lg('finallayer','FinalLayer')],[lg('eb1a','EB1A Experts')],[lg('deepija','Deepija Telecom')],[lg('primehire','PrimeHire')],[lg('therightdoctors','TheRightDoctors')]];
+const B2=[[lg('vijetha','Vijetha Supermarkets')],[lg('supreme','Supreme')],[lg('zibcha','Zibcha')],[lg('toniguy','Toni&amp;Guy')],[lg('anvi','Anvi Fresh Mart')],[lg('skinska','Skinska')],[lg('jubilee','Jubilee Arena')],[lg('challengers','Challengers Badminton Club')],['<b>+3</b>','<em>SaaS and tech brands</em>']];
+const chip=d=>b=>`<span${d?' class="dup" aria-hidden="true"':''}>${b.join('')}</span>`;
+$('lg1').innerHTML=B1.map(chip(0)).join('')+B1.map(chip(1)).join('');$('lg2').innerHTML=B2.map(chip(0)).join('')+B2.map(chip(1)).join('');
+$('tk2').innerHTML=[...T,...T].map(t=>`<span>${t}</span>`).join('');
+const calm=matchMedia('(prefers-reduced-motion: reduce)').matches;
+if(!calm){
+ const io=new IntersectionObserver(es=>es.forEach(e=>{if(!e.isIntersecting)return;io.unobserve(e.target);const el=e.target,txt=el.textContent,m=txt.match(/^([^\d]*)([\d,.]+)(.*)$/);if(!m)return;const end=parseFloat(m[2].replace(/,/g,'')),dec=(m[2].split('.')[1]||'').length,com=m[2].includes(',');let t0;const f=t=>{t0??=t;const k=Math.min(1,(t-t0)/1200),v=end*(1-(1-k)**3);let s=v.toFixed(dec);if(com)s=Number(s).toLocaleString('en-US',{minimumFractionDigits:dec,maximumFractionDigits:dec});el.textContent=m[1]+s+m[3];if(k<1)requestAnimationFrame(f);else el.textContent=txt};requestAnimationFrame(f)}),{threshold:.6});
+ document.querySelectorAll('.facts b,.kc b,.tiles b,.ins b,.pr .k').forEach(b=>io.observe(b));
+ const c=document.createElement('div');c.className='cursor';document.body.append(c);
+ addEventListener('pointermove',e=>{c.style.left=e.clientX+'px';c.style.top=e.clientY+'px'},{passive:true});
+ document.addEventListener('pointerover',e=>c.classList.toggle('big',!!e.target.closest('a,button,.pc,.sh')));
+}
+}</script>
+</body>
+</html>
